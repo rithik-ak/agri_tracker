@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f2f6ff;
+  color: #1c1f2b;
+}
+
+.app-shell {
+  max-width: 860px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 16px 48px rgba(15, 23, 42, 0.08);
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+.card {
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.85rem;
+  margin: 0.45rem 0 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #fff;
+}
+
+button {
+  cursor: pointer;
+  padding: 0.85rem 1.25rem;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 12px;
+  transition: background 0.18s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.alert {
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+label {
+  font-weight: 600;
+}
+
+.upload-block {
+  display: grid;
+  gap: 0.75rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+nav button {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+nav button.active {
+  background: #2563eb;
+  color: white;
+}
